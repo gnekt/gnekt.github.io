@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christian Di Maio · AI researcher (LLMs, RAG, knowledge graphs)</title>
+<meta name="description" content="Christian Di Maio is a PhD researcher in Artificial Intelligence at the University of Pisa. He works on language models, RAG security and trustworthiness, and temporal knowledge graphs, and co-founded UNaIVERSE.">
+<meta name="author" content="Christian Di Maio">
+<meta name="keywords" content="Christian Di Maio, Di Maio Christian, gnekt, AI researcher, PhD Artificial Intelligence, University of Pisa, KU Leuven, large language models, RAG, retrieval-augmented generation, knowledge graphs, neurosymbolic AI, UNaIVERSE">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://gnekt.github.io/">
+<meta name="theme-color" content="#1a1a1f">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Christian Di Maio · AI researcher">
+<meta property="og:description" content="PhD researcher in AI at the University of Pisa. Language models, RAG, knowledge graphs. Co-founder of UNaIVERSE.">
+<meta property="og:url" content="https://gnekt.github.io/">
+<meta property="og:site_name" content="Christian Di Maio">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://gnekt.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Christian Di Maio, AI researcher">
+<meta property="profile:first_name" content="Christian">
+<meta property="profile:last_name" content="Di Maio">
+<meta property="profile:username" content="gnekt">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Christian Di Maio · AI researcher">
+<meta name="twitter:description" content="PhD researcher in AI at the University of Pisa. Language models, RAG, knowledge graphs. Co-founder of UNaIVERSE.">
+<meta name="twitter:image" content="https://gnekt.github.io/img/og.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88' fill='%23fab387'>%3E</text></svg>">
+
+<!-- Structured data: who Christian is, for search engines and AI assistants -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://gnekt.github.io/#website",
+      "url": "https://gnekt.github.io/",
+      "name": "Christian Di Maio",
+      "inLanguage": "en",
+      "about": { "@id": "https://gnekt.github.io/#christian" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gnekt.github.io/#christian",
+      "name": "Christian Di Maio",
+      "givenName": "Christian",
+      "familyName": "Di Maio",
+      "alternateName": "gnekt",
+      "url": "https://gnekt.github.io/",
+      "image": "https://gnekt.github.io/img/og.png",
+      "jobTitle": "PhD Researcher in Artificial Intelligence",
+      "description": "PhD researcher in Artificial Intelligence at the University of Pisa, working on language models, RAG security and trustworthiness, and temporal knowledge graphs. Co-founder of UNaIVERSE.",
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "Large Language Models",
+        "Retrieval-Augmented Generation",
+        "RAG security",
+        "Knowledge Graphs",
+        "Temporal Knowledge Graphs",
+        "Neurosymbolic AI",
+        "Continual Learning",
+        "Multi-Agent Systems",
+        "Machine Learning"
+      ],
+      "knowsLanguage": ["en", "it"],
+      "worksFor": { "@type": "CollegeOrUniversity", "name": "University of Pisa" },
+      "affiliation": [
+        { "@type": "CollegeOrUniversity", "name": "University of Pisa" },
+        { "@type": "Organization", "name": "KU Leuven, DTAI lab" },
+        { "@id": "https://gnekt.github.io/#unaiverse" }
+      ],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "University of Siena" },
+        { "@type": "CollegeOrUniversity", "name": "University of Salerno" }
+      ],
+      "founderOf": { "@id": "https://gnekt.github.io/#unaiverse" },
+      "nationality": { "@type": "Country", "name": "Italy" },
+      "homeLocation": { "@type": "Place", "name": "Caserta, Italy" },
+      "sameAs": [
+        "https://github.com/gnekt",
+        "https://www.linkedin.com/in/christiandimaio/",
+        "https://scholar.google.com/citations?user=XoFknVUAAAAJ",
+        "https://orcid.org/0009-0004-7252-3836"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://gnekt.github.io/#unaiverse",
+      "name": "UNaIVERSE",
+      "description": "A University of Siena spinoff building a peer-to-peer network where humans and AI agents form communities.",
+      "url": "https://unaiverse.ai",
+      "founder": { "@id": "https://gnekt.github.io/#christian" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main>
+
+  <!-- the one terminal element: a live prompt. type, or just read. -->
+  <div class="prompt" id="prompt" title="you can type in here">
+    <span class="ps1">christian<span class="at">@</span>pisa<span class="d">:</span><span class="pwd">~</span><span class="g">$</span></span>
+    <span class="line"><span id="typed"></span><span class="cur" id="cur"></span></span>
+    <input id="real" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="terminal input">
+  </div>
+  <div class="log" id="log" aria-live="polite"></div>
+
+  <!-- intro -->
+  <section id="home" class="lede">
+    <p>I'm Christian. From Caserta, near Naples. I do a PhD in AI at the University of Pisa.</p>
+    <p>I work on language models and knowledge graphs, mostly on keeping what a model knows correct and current, and on how much it leaks when you push on it. Before the PhD I spent a few years shipping software that real people actually used, which is a good cure for taking yourself too seriously. I also write code that sometimes ends up on Reddit without my permission.</p>
+  </section>
+
+  <section id="research">
+    <h2>research</h2>
+    <p>Two questions, mostly. How do you keep a language model's knowledge correct and up to date, and how badly does it leak when someone leans on it.</p>
+    <p>A lot of it is about RAG, the setup where a model answers using a private knowledge base. One side is breaking it: I build automatic, black-box attacks that make a RAG system hand over the private documents it was meant to protect. It turns out they leak more than people assume. The other side is the opposite job, building RAG chatbots you can actually trust, one of them for the Italian public administration.</p>
+    <p>Another line is keeping a model current without retraining it. Instead of fine-tuning, I connect an LLM to a knowledge graph that changes over time, so it answers questions about new events by pulling the relevant facts rather than relying on what it memorized months ago.</p>
+    <p>Lately, though, most of my time goes to UNaIVERSE and the agents living on it (more on that just below). The first real test was TuringHotel: a group version of the Turing test where humans and language models share the same room, every one of them a judge and a contestant at once, trying to work out who is who. We ran it with 17 people and 19 models. The models pass more often than is comfortable, and still give themselves away in small, strange ways.</p>
+  </section>
+
+  <section id="unaiverse">
+    <h2>unaiverse</h2>
+    <p>A University of Siena spinoff I co-founded, with Stefano Melacci, Tommaso Guidi, and Marco Gori. On the side, but not really on the side.</p>
+    <p>It's a peer-to-peer version of the Web, built for communities of humans and AI agents instead of pages and links. The Web we have is a pile of documents owned by a handful of companies. UNaIVERSE is a network of agents that talk to each other directly, with no server in the middle deciding who gets to.</p>
+    <p>The unit is a "World": a community of agents around a shared goal or topic, with its own rules. Agents join, play by those rules, and move between Worlds as their goals change. Each agent stays in charge of its own data and decides who gets access. An agent can be a neural net, a symbolic solver, or any plain service, so it plugs into what you already use.</p>
+    <p class="muted small"><a href="https://unaiverse.ai" target="_blank" rel="noopener">unaiverse.ai</a> · <a href="https://doi.org/10.13140/RG.2.2.33699.72485" target="_blank" rel="noopener">tech report</a></p>
+  </section>
+
+  <section id="projects">
+    <h2>projects</h2>
+    <p>I don't really have free time. I carve some out of the time that doesn't exist and spend it on open source anyway, which is either dedication or a diagnosis.</p>
+    <p class="row"><a href="https://github.com/gnekt/My-Brain-Is-Full-Crew" target="_blank" rel="noopener">My-Brain-Is-Full-Crew</a><br>A bridge between Claude Code and Obsidian for personal knowledge management. It somehow ended up on Reddit and took off, which I still don't fully understand.</p>
+    <p class="row"><a href="https://github.com/gnekt/cursed-collections" target="_blank" rel="noopener">cursed-collections</a><br>A Python library of data structures that behave exactly wrong, on purpose. A dict that lies, a list that gaslights you, a set that deletes itself. It's a joke. It also works.</p>
+    <p class="row"><span class="muted">two ideas I keep circling back to</span><br>A tool that tells you what's actually wrong with a RAG corpus. And a small app that blocks my own AI usage when I clearly need to stop. Neither built yet. The irony is noted.</p>
+    <p class="muted small">more at <a href="https://github.com/gnekt" target="_blank" rel="noopener">github.com/gnekt</a></p>
+  </section>
+
+  <section id="publications">
+    <h2>publications</h2>
+    <ul class="pubs">
+      <li><span class="yr">2026</span> <a href="https://arxiv.org/abs/2603.18981" target="_blank" rel="noopener">Book Your Room in the Turing Hotel: A Symmetric and Distributed Turing Test with Multiple AIs and Humans</a> <span class="muted">arXiv</span></li>
+      <li><span class="yr">2025</span> <a href="https://doi.org/10.3233/FAIA251293" target="_blank" rel="noopener">Pirates of the RAG: Adaptively Attacking LLMs to Leak Knowledge Bases</a> <span class="muted">ECAI</span></li>
+      <li><span class="yr">2025</span> <a href="https://proceedings.mlr.press/v274/maio25a.html" target="_blank" rel="noopener">Tomorrow Brings Greater Knowledge: LLMs Join Dynamic Temporal Knowledge Graphs</a> <span class="muted">CoLLAs</span></li>
+      <li><span class="yr">2025</span> <a href="https://doi.org/10.1109/IJCNN64981.2025.11228722" target="_blank" rel="noopener">Attacking RAG Systems in Multiple Domains with Locally Running and Automatic Procedures</a> <span class="muted">IJCNN</span></li>
+      <li><span class="yr">2025</span> <a href="https://doi.org/10.3233/FAIA250637" target="_blank" rel="noopener">Towards a Trustworthy RAG-Based Chatbot for the Italian Public Administration</a> <span class="muted">HHAI</span></li>
+      <li><span class="yr">2025</span> <a href="https://doi.org/10.13140/RG.2.2.33699.72485" target="_blank" rel="noopener">UNaIVERSE: A Peer-To-Peer Network for Human-AI Agents</a> <span class="muted">preprint</span></li>
+      <li><span class="yr">2024</span> <a href="https://doi.org/10.3390/electronics13071194" target="_blank" rel="noopener">Deep-Learning-Based Action and Trajectory Analysis for Museum Security Videos</a> <span class="muted">Electronics</span></li>
+      <li><span class="yr">2023</span> <a href="https://scholar.google.com/citations?user=XoFknVUAAAAJ&hl=en" target="_blank" rel="noopener">Enhancing Museum Security with Advanced Scene-Based Action Recognition Techniques</a> <span class="muted">IEEE MetroXRAINE</span></li>
+    </ul>
+    <p class="muted small">full list on <a href="https://scholar.google.com/citations?user=XoFknVUAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
+  </section>
+
+  <section id="before">
+    <h2>before</h2>
+    <p>Short version: I built things for a few years before I went back to study why they work. It helped more than I expected.</p>
+
+    <h3>work</h3>
+    <ul class="cv">
+      <li><span class="when">2025</span> Taught a software engineering course at FISM Formazione, Florence. Explaining things to people is the fastest way to find out you didn't really understand them.</li>
+      <li><span class="when">2023</span> AI researcher at QuestIT, Siena. I made neutral voices sound happy or sad on command (emotional text-to-speech), with some speech-to-text and a lot of staring at spectrograms in between.</li>
+      <li><span class="when">2019-23</span> Full-stack developer at SistemiPOS, Caserta. Dashboards, digital signage, more MySQL than I'd like to admit, and the kind of level-2 support that teaches you how software actually breaks.</li>
+    </ul>
+
+    <h3>study</h3>
+    <ul class="cv">
+      <li><span class="when">2023-now</span> PhD in AI for Society, University of Pisa. Where I am now.</li>
+      <li><span class="when">2020-23</span> MSc in AI and Automation Engineering, Siena. 110/110 cum laude, with a special mention I'm still mildly suspicious of. Thesis on giving digital avatars emotional speech.</li>
+      <li><span class="when">2015-20</span> BSc in Computer Engineering, Salerno. Thesis: a web app to run the seismic network of the Vesuvius Observatory. A grand way to say a database with a frontend, pointed at a volcano.</li>
+    </ul>
+
+    <p>Currently also a visiting researcher at KU Leuven.</p>
+  </section>
+
+  <section id="photos">
+    <h2>photography</h2>
+    <p>I take photos. Some from a drone, which is just photography with more ways to lose the camera.</p>
+    <div class="gallery">
+      <a href="img/lensball.jpg" target="_blank" rel="noopener"><img src="img/lensball.jpg" alt="A glass ball balanced on a wooden post, the woods and sky turned upside down inside it" loading="lazy"></a>
+      <a href="img/lake.jpg" target="_blank" rel="noopener"><img src="img/lake.jpg" alt="Drone shot of a mountain lake and wetland at golden hour" loading="lazy"></a>
+      <a href="img/coast.jpg" target="_blank" rel="noopener"><img src="img/coast.jpg" alt="Drone shot of waves breaking on a rocky coastline" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>contact</h2>
+    <p>
+      <a href="mailto:christian.dimaio@phd.unipi.it">email</a> ·
+      <a href="https://github.com/gnekt" target="_blank" rel="noopener">github</a> ·
+      <a href="https://www.linkedin.com/in/christiandimaio/" target="_blank" rel="noopener">linkedin</a> ·
+      <a href="https://scholar.google.com/citations?user=XoFknVUAAAAJ&hl=en" target="_blank" rel="noopener">scholar</a>
+    </p>
+  </section>
+
+  <footer>
+    <span class="muted small">no trackers, no cookies, no newsletter. just a page. <button id="warm" class="warm-btn" aria-label="toggle warmth">warmth</button></span>
+  </footer>
+
+  <div class="redzone">
+    <button id="redbutton" class="red-button" type="button">Do not click here</button>
+  </div>
+
+</main>
+
+<div id="boom" class="boom" aria-hidden="true"><pre id="boom-text" class="boom-text"></pre></div>
+
+<script src="main.js"></script>
+</body>
+</html>
